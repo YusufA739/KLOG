@@ -4,10 +4,13 @@
 import discord,time
 #from discord.ext import tasks #abandoned
 from pynput import keyboard
+from pathlib import Path
+
 import functools
 
+
 # Replace with your bot token and channel ID
-token_list = open("tokens.env","r")
+token_list = open(sorted(Path(__file__).resolve().parent.glob("tokens.env"))[0], "r")
 token_list = token_list.readlines()
 token_list = [carrier.strip() for carrier in token_list]
 #token_list = token_list[0].split()
