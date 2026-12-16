@@ -1,0 +1,1 @@
+python -m nuitka bot4work.pyw --onefile --standalone --windows-console-mode='disable'
