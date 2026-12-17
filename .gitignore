@@ -1,2 +1,3 @@
 tokens.env
-bot4workPlaintext.*
+bot4work*.*
+*.exe
