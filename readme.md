@@ -25,7 +25,7 @@ Next, go to the Bot tab. You should be taken there. If you weren't, go to the ho
 Now, enable all the "Priveleged Gateway Intents" settings. Also, reset your token, then copy it to notepad and keep it safe somewhere - like a password manager etc.
 ![](images/image2.png)
 
-Now, add the bot to a server. Go to the installation tab, on the side panel.
+Now, add the bot to a server. Go to the -installation- OAuth tab, on the side panel.
 
 ![](images/image3.png)
 
